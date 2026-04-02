@@ -1,0 +1,13 @@
+.flex-pai{
+    background-image:linear-gradient(blue, red);
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.flex-pai div{
+    background:white;
+    border: 1px solid black;
+    margin:5px;
+    padding:30px;
+}

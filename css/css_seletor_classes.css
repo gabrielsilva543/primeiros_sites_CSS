@@ -1,0 +1,27 @@
+body{
+    background-image: url(../img/rickus-mortis-laughing-rick-ai.gif);
+background-size: contain;
+}
+.fontezona {
+    text-align: center;
+    font-size: 100px;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+}
+.alinhamento{
+    text-align: center;
+}
+
+
+#sizeandcolor {
+    color: blue;
+    font-size: 40px;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(0, 255, 179);
+    text-decoration: none;
+}
+
+#sizeandcolor:hover {
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+
+}

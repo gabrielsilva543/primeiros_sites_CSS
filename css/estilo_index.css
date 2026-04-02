@@ -1,0 +1,89 @@
+@media screen and (max-width:1024px) and (min-width:600px)
+{
+/* colocar outras propiedades ao site usando Media Querie para resoluções diferentes (dispositivos variados)*/
+}
+
+
+*{
+    box-sizing:border-box;
+    padding:0;
+    margin:0;
+}
+
+body {
+    background-image:url(../img/14a4f46bbdc0f77e93996fe1df22300a.gif);
+    position: relative;
+    color: white;
+    font-size: 50px;
+    overflow-x: hidden;
+}
+
+/* cotorno título*/
+
+
+.contorno {
+    position: relative;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+}
+
+textarea {
+    position: relative;
+    margin: 20px 1%;
+    color: rgb(226, 8, 226);
+    width: 390px;
+    height: 200px;
+    border-color: rgb(168, 8, 8);
+    border-width: 2px;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+/* Elemento links*/
+#linkcolor1 {
+    position: relative;
+    margin: 20px 1%;
+    color: rgb(5, 255, 255);
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(0, 102, 255);
+    text-decoration: none;
+    
+}
+
+#linkcolor2 {
+    position: relative;
+    margin: 20px 1%;
+    color: rgb(252, 50, 50);
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(252, 122, 0);
+    text-decoration: none;
+
+}
+
+#linkcolor3 {
+    position: relative;
+    margin: 20px 1%;
+    color: rgb(111, 38, 179);
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(255, 0, 191);
+    text-decoration: none;
+}
+
+/* Elemento links hover*/
+
+#linkcolor1:hover {
+
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+}
+
+#linkcolor2:hover {
+
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+
+}
+
+#linkcolor3:hover {
+
+    -webkit-text-stroke-color: rgb(255, 255, 255);
+
+}
+    

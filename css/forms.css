@@ -1,0 +1,58 @@
+
+
+h1{
+    color:white;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+}
+
+body {
+    position: relative;
+    background-color:rgb(66, 194, 187);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position: 50%;
+}
+
+.girl:hover{
+   opacity: 0.8; 
+}
+
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+#colocaçao {
+    font-size: 20px;
+}
+
+a {
+    font-size: 30px;
+}
+
+input {
+    border: 2px solid black;
+}
+
+#linkcolor3 {
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgb(0, 0, 0);
+}
+
+#margem {
+    margin-left: 70px;
+}
+
+img {
+    margin-left: 80%;
+    margin-top: -10%;
+}
+
+#linkcolor3:hover {
+    -webkit-text-stroke-color: rgb(133, 133, 133);
+}
